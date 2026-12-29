@@ -1,0 +1,3 @@
+fi:
+  site_settings:
+    keke_latest_posters_enabled: "Näytä ketjuluettelossa viimeisimpien kirjoittajien profiilikuvat. Jos asetus on pois päältä, näkyy vain viimeisin kirjoittaja. Toimii Keskuskentän teeman kanssa."

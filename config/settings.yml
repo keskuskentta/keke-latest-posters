@@ -1,0 +1,3 @@
+plugins:
+  keke_latest_posters_enabled:
+    default: true
